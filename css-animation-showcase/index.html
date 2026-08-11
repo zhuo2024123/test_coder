@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS动画展示 - 学习CSS动画的好地方</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>CSS动画展示库</h1>
+            <p>学习CSS动画的各种用法，查看示例和对应代码</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="animation-section">
+            <h2>基础动画效果</h2>
+            
+            <div class="animation-demo">
+                <h3>1. 淡入淡出动画</h3>
+                <div class="demo-container">
+                    <div class="fade-box" id="fadeBox">淡入淡出效果</div>
+                </div>
+                <div class="code-container">
+                    <pre><code class="code-block">/* CSS代码 */
+.fade-box {
+  width: 200px;
+  height: 100px;
+  background-color: #3498db;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeInOut 3s infinite;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0.2; }
+  50% { opacity: 1; }
+  100% { opacity: 0.2; }
+}</code></pre>
+                </div>
+            </div>
+            
+            <div class="animation-demo">
+                <h3>2. 移动动画</h3>
+                <div class="demo-container">
+                    <div class="move-box" id="moveBox">左右移动</div>
+                </div>
+                <div class="code-container">
+                    <pre><code class="code-block">/* CSS代码 */
+.move-box {
+  width: 100px;
+  height: 100px;
+  background-color: #e74c3c;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: moveLeftRight 3s infinite;
+}
+
+@keyframes moveLeftRight {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(200px); }
+  100% { transform: translateX(0); }
+}</code></pre>
+                </div>
+            </div>
+            
+            <div class="animation-demo">
+                <h3>3. 旋转动画</h3>
+                <div class="demo-container">
+                    <div class="rotate-box" id="rotateBox">旋转效果</div>
+                </div>
+                <div class="code-container">
+                    <pre><code class="code-block">/* CSS代码 */
+.rotate-box {
+  width: 100px;
+  height: 100px;
+  background-color: #2ecc71;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: rotate 2s infinite linear;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}</code></pre>
+                </div>
+            </div>
+            
+            <div class="animation-demo">
+                <h3>4. 缩放动画</h3>
+                <div class="demo-container">
+                    <div class="scale-box" id="scaleBox">缩放效果</div>
+                </div>
+                <div class="code-container">
+                    <pre><code class="code-block">/* CSS代码 */
+.scale-box {
+  width: 100px;
+  height: 100px;
+  background-color: #9b59b6;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: scale 2s infinite;
+}
+
+@keyframes scale {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.5); }
+  100% { transform: scale(1); }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+        
+        <section class="animation-section">
+            <h2>高级动画效果</h2>
+            
+            <div class="animation-demo">
+                <h3>5. 弹跳动画</h3>
+                <div class="demo-container">
+                    <div class="bounce-box" id="bounceBox">弹跳效果</div>
+                </div>
+                <div class="code-container">
+                    <pre><code class="code-block">/* CSS代码 */
+.bounce-box {
+  width: 50px;
+  height: 50px;
+  background-color: #f39c12;
+  border-radius: 50%;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-100px); }
+}</code></pre>
+                </div>
+            </div>
+            
+            <div class="animation-demo">
+                <h3>6. 脉冲动画</h3>
+                <div class="demo-container">
+                    <div class="pulse-box" id="pulseBox">脉冲效果</div>
+                </div>
+                <div class="code-container">
+                    <pre><code class="code-block">/* CSS代码 */
+.pulse-box {
+  width: 100px;
+  height: 100px;
+  background-color: #1abc9c;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(26, 188, 156, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 20px rgba(26, 188, 156, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(26, 188, 156, 0);
+  }
+}</code></pre>
+                </div>
+            </div>
+            
+            <div class="animation-demo">
+                <h3>7. 摆动动画</h3>
+                <div class="demo-container">
+                    <div class="swing-box" id="swingBox">摆动效果</div>
+                </div>
+                <div class="code-container">
+                    <pre><code class="code-block">/* CSS代码 */
+.swing-box {
+  width: 100px;
+  height: 100px;
+  background-color: #e67e22;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: swing 2s infinite ease-in-out;
+}
+
+@keyframes swing {
+  0%, 100% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+}</code></pre>
+                </div>
+            </div>
+            
+            <div class="animation-demo">
+                <h3>8. 闪烁动画</h3>
+                <div class="demo-container">
+                    <div class="blink-box" id="blinkBox">闪烁效果</div>
+                </div>
+                <div class="code-container">
+                    <pre><code class="code-block">/* CSS代码 */
+.blink-box {
+  width: 100px;
+  height: 100px;
+  background-color: #d35400;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0.3; }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+        
+        <section class="animation-section">
+            <h2>动画组合效果</h2>
+            
+            <div class="animation-demo">
+                <h3>9. 组合动画：旋转+缩放</h3>
+                <div class="demo-container">
+                    <div class="combo-box" id="comboBox">旋转缩放</div>
+                </div>
+                <div class="code-container">
+                    <pre><code class="code-block">/* CSS代码 */
+.combo-box {
+  width: 80px;
+  height: 80px;
+  background-color: #8e44ad;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: rotateScale 2s infinite;
+}
+
+@keyframes rotateScale {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.5);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}</code></pre>
+                </div>
+            </div>
+            
+            <div class="animation-demo">
+                <h3>10. 加载动画</h3>
+                <div class="demo-container">
+                    <div class="loader" id="loader">加载中...</div>
+                </div>
+                <div class="code-container">
+                    <pre><code class="code-block">/* CSS代码 */
+.loader {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>CSS动画展示库 - 专为前端学习者设计</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
